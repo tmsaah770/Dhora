@@ -1,0 +1,18 @@
+# Ignore zipped files or backups
+PROJECT.zip
+*.zip
+*.rar
+*.tar.gz
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE / local server settings
+.vscode/
+.idea/
+.gemini/
+node_modules/
+.npm/
+.yarn/
+*.log

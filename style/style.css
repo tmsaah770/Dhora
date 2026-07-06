@@ -45,6 +45,10 @@
     --dark:black;
 }
 
+html, body {
+    overflow-x: hidden;
+}
+
 body{
     font-family: var(--body-regular);
     
@@ -743,8 +747,8 @@ overflow: hidden;
 @media (max-width: 992px){
    .logo{
     display: flex;
-    justify-content: space-between;
-    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
     gap: 30px;
     align-items: center;
 }
@@ -1151,6 +1155,8 @@ font-size: 15px;
 .movie-2 .left-2 .con-img-2 img{
     position: relative;
     border-radius: 5px;
+    max-width: 100%;
+    height: auto;
 }
 .movie-2 .left-2 .con-img-2 div{
     position: absolute;
@@ -1236,6 +1242,9 @@ transition: .3s;
 @media (max-width: 570px){
        .movie-2 .right-2 b{
         font-size: 38px;
+       }
+       .movie-2 .left-2 .con-img-2::before{
+        display: none;
        }
 }
 
@@ -1424,17 +1433,27 @@ transition: .3s;
         display: none;
        }
        .contact{
-         height: 350px;
+         height: auto;
+         padding: 40px 20px;
        }
        .contact .container{
         flex-direction: column;
+        justify-content: center;
+        gap: 25px;
+        text-align: center;
        }
        .contact .container button{
-        margin-left: -220px;
+        margin-left: 0;
+        align-self: center;
+        width: 100%;
+        max-width: 200px;
        }
        .contact .container div{
-        display: grid;
-        padding-left:50px ;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding-left: 0;
        }
 }
 @media (max-width: 570px){
@@ -1556,6 +1575,7 @@ transition: .3s;
 }
 .wepfoot .card:nth-of-type(4) .las input{
    height: 60px;
+   width: 100%;
    border: 1px solid  #37486F;
    font-size: 16px;
    font-weight: 400;
@@ -1598,10 +1618,10 @@ transition: .3s;
        .wepfoot{
         grid-template-columns: repeat(3, 1fr);
        }
-       .container .card >div:first-child b{
+       .wepfoot .card >div:first-child b{
            font-size: 23px;
        }
-         .container .card >div:last-child b{
+         .wepfoot .card >div:last-child b{
             font-size: 19px;
          }
 }
@@ -1609,10 +1629,10 @@ transition: .3s;
       .wepfoot{
         grid-template-columns: repeat(2, 1fr);
        }
-       .container .card >div:first-child b{
+       .wepfoot .card >div:first-child b{
            font-size: 27px;
        }
-         .container .card >div:last-child b{
+         .wepfoot .card >div:last-child b{
             font-size: 22px;
          }
 }
@@ -1620,10 +1640,10 @@ transition: .3s;
        .wepfoot{
         grid-template-columns: 1fr;
        }
-       .container .card >div:first-child b{
+       .wepfoot .card >div:first-child b{
            font-size: 30px;
        }
-         .container .card >div:last-child b{
+         .wepfoot .card >div:last-child b{
             font-size: 25px;
          }
 }
